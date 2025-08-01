@@ -1,0 +1,7 @@
+package basicsOfTestNG;
+
+public class FirstTestNGProgram {
+	
+	@Test
+	
+}

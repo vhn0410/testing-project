@@ -1,0 +1,10 @@
+package basicsOfTestNG;
+
+public class FirstTestNGProgram {
+	
+	@Test
+	public void tc1() {
+		// TODO Auto-generated method stub
+
+	}
+}

@@ -1,0 +1,13 @@
+package Bookings;
+
+import org.testng.annotations.DataProvider;
+
+public class bookingdp {
+
+	@DataProvider(name = "myData")
+	public Object[][] myDataProvider() {
+		Object[][] obj = new Object[4][2];
+		
+		
+	}
+}

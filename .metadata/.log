@@ -1,0 +1,631 @@
+!SESSION 2025-07-29 21:42:04.471 -----------------------------------------------
+eclipse.buildId=4.36.0.20250605-1300
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-29 21:42:42.094
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-29 21:42:49.998
+!MESSAGE Logback config file: C:\Users\ADMIN\eclipse-workspace\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-07-29 21:43:07.494
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\ADMIN'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+!SESSION 2025-07-30 14:08:02.762 -----------------------------------------------
+eclipse.buildId=4.36.0.20250605-1300
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-30 14:08:37.401
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-30 14:08:43.482
+!MESSAGE Logback config file: C:\Users\ADMIN\eclipse-workspace\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-07-30 14:08:54.328
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\ADMIN'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+!SESSION 2025-07-30 15:39:42.906 -----------------------------------------------
+eclipse.buildId=4.36.0.20250605-1300
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-30 15:39:45.291
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-30 15:39:55.796
+!MESSAGE Logback config file: C:\Users\ADMIN\eclipse-workspace\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-07-30 15:40:05.130
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\ADMIN'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+!SESSION 2025-07-30 15:58:29.001 -----------------------------------------------
+eclipse.buildId=4.36.0.20250605-1300
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product -data file:/C:/Users/ADMIN/eclipse-workspace/
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-30 15:58:32.086
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY org.eclipse.equinox.p2.core 4 0 2025-07-30 15:58:33.625
+!MESSAGE Provisioning exception
+!STACK 1
+org.eclipse.equinox.p2.core.ProvisionException: No repository found at jar:file:/C:/Users/ADMIN/eclipse/java-2025-06/eclipse/dropins/artifacts.jar!/.
+	at org.eclipse.equinox.internal.p2.repository.helpers.AbstractRepositoryManager.fail(AbstractRepositoryManager.java:437)
+	at org.eclipse.equinox.internal.p2.repository.helpers.AbstractRepositoryManager.loadRepository(AbstractRepositoryManager.java:766)
+	at org.eclipse.equinox.internal.p2.metadata.repository.MetadataRepositoryManager.loadRepository(MetadataRepositoryManager.java:112)
+	at org.eclipse.equinox.internal.p2.metadata.repository.MetadataRepositoryManager.loadRepository(MetadataRepositoryManager.java:107)
+	at org.eclipse.equinox.internal.p2.metadata.repository.MetadataRepositoryManager.loadRepository(MetadataRepositoryManager.java:1)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.Activator.loadRepository(Activator.java:141)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.Activator.loadMetadataRepository(Activator.java:98)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.DropinsRepositoryListener.getMetadataRepository(DropinsRepositoryListener.java:246)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.DropinsRepositoryListener.addRepository(DropinsRepositoryListener.java:133)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.DropinsRepositoryListener.added(DropinsRepositoryListener.java:103)
+	at org.eclipse.equinox.internal.provisional.p2.directorywatcher.DirectoryWatcher.processFile(DirectoryWatcher.java:209)
+	at org.eclipse.equinox.internal.provisional.p2.directorywatcher.DirectoryWatcher.scanDirectories(DirectoryWatcher.java:169)
+	at org.eclipse.equinox.internal.provisional.p2.directorywatcher.DirectoryWatcher.poll(DirectoryWatcher.java:115)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.Activator.watchDropins(Activator.java:524)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.Activator.start(Activator.java:169)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$2.run(BundleContextImpl.java:826)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$2.run(BundleContextImpl.java:1)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:818)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.start(BundleContextImpl.java:768)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle.startWorker0(EquinoxBundle.java:1066)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$EquinoxModule.startWorker(EquinoxBundle.java:394)
+	at org.eclipse.osgi.container.Module.doStart(Module.java:643)
+	at org.eclipse.osgi.container.Module.start(Module.java:500)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2043)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+!SUBENTRY 1 org.eclipse.equinox.p2.metadata.repository 4 1000 2025-07-30 15:58:33.627
+!MESSAGE No repository found at jar:file:/C:/Users/ADMIN/eclipse/java-2025-06/eclipse/dropins/artifacts.jar!/.
+
+!ENTRY org.eclipse.equinox.p2.core 4 0 2025-07-30 15:58:33.767
+!MESSAGE Provisioning exception
+!STACK 1
+org.eclipse.equinox.p2.core.ProvisionException: No repository found at jar:file:/C:/Users/ADMIN/eclipse/java-2025-06/eclipse/dropins/content.jar!/.
+	at org.eclipse.equinox.internal.p2.repository.helpers.AbstractRepositoryManager.fail(AbstractRepositoryManager.java:437)
+	at org.eclipse.equinox.internal.p2.repository.helpers.AbstractRepositoryManager.loadRepository(AbstractRepositoryManager.java:766)
+	at org.eclipse.equinox.internal.p2.artifact.repository.ArtifactRepositoryManager.loadRepository(ArtifactRepositoryManager.java:133)
+	at org.eclipse.equinox.internal.p2.artifact.repository.ArtifactRepositoryManager.loadRepository(ArtifactRepositoryManager.java:127)
+	at org.eclipse.equinox.internal.p2.artifact.repository.ArtifactRepositoryManager.loadRepository(ArtifactRepositoryManager.java:1)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.Activator.loadRepository(Activator.java:141)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.Activator.loadArtifactRepository(Activator.java:132)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.DropinsRepositoryListener.getArtifactRepository(DropinsRepositoryListener.java:275)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.DropinsRepositoryListener.addRepository(DropinsRepositoryListener.java:134)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.DropinsRepositoryListener.added(DropinsRepositoryListener.java:103)
+	at org.eclipse.equinox.internal.provisional.p2.directorywatcher.DirectoryWatcher.processFile(DirectoryWatcher.java:209)
+	at org.eclipse.equinox.internal.provisional.p2.directorywatcher.DirectoryWatcher.scanDirectories(DirectoryWatcher.java:169)
+	at org.eclipse.equinox.internal.provisional.p2.directorywatcher.DirectoryWatcher.poll(DirectoryWatcher.java:115)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.Activator.watchDropins(Activator.java:524)
+	at org.eclipse.equinox.internal.p2.reconciler.dropins.Activator.start(Activator.java:169)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$2.run(BundleContextImpl.java:826)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl$2.run(BundleContextImpl.java:1)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.startActivator(BundleContextImpl.java:818)
+	at org.eclipse.osgi.internal.framework.BundleContextImpl.start(BundleContextImpl.java:768)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle.startWorker0(EquinoxBundle.java:1066)
+	at org.eclipse.osgi.internal.framework.EquinoxBundle$EquinoxModule.startWorker(EquinoxBundle.java:394)
+	at org.eclipse.osgi.container.Module.doStart(Module.java:643)
+	at org.eclipse.osgi.container.Module.start(Module.java:500)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2043)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+!SUBENTRY 1 org.eclipse.equinox.p2.artifact.repository 4 1000 2025-07-30 15:58:33.767
+!MESSAGE No repository found at jar:file:/C:/Users/ADMIN/eclipse/java-2025-06/eclipse/dropins/content.jar!/.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-07-30 15:58:37.156
+!MESSAGE Logback config file: C:\Users\ADMIN\eclipse-workspace\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-07-30 15:58:44.706
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\ADMIN'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 15:59:30.446
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 51639 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-1528207991\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin org.testng.remote.RemoteTestNG -serport 51639 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-1528207991\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:02:02.909
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 51693 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1995527107\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin org.testng.remote.RemoteTestNG -serport 51693 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1995527107\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:02:46.827
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 51721 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--679993997\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin org.testng.remote.RemoteTestNG -serport 51721 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--679993997\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:02:54.313
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 51733 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-1363792160\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin org.testng.remote.RemoteTestNG -serport 51733 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-1363792160\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:03:06.964
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 51748 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1980613845\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin org.testng.remote.RemoteTestNG -serport 51748 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1980613845\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:11:50.698
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 52079 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-1084646704\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project4TestNG\bin org.testng.remote.RemoteTestNG -serport 52079 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project4TestNG\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-1084646704\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:11:56.029
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project5\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 52083 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project5\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-1863393802\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project5\bin org.testng.remote.RemoteTestNG -serport 52083 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project5\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-1863393802\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:13:28.852
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project5\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 52117 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project5\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-777186361\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project5\bin org.testng.remote.RemoteTestNG -serport 52117 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project5\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-777186361\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:14:17.405
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project5\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 52127 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project5\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1393354040\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project5\bin org.testng.remote.RemoteTestNG -serport 52127 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project5\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1393354040\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:19:35.443
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project7\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 52391 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1618753430\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project7\bin org.testng.remote.RemoteTestNG -serport 52391 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1618753430\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:20:41.423
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project7\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 52402 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--2049379395\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project7\bin org.testng.remote.RemoteTestNG -serport 52402 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--2049379395\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:20:58.303
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project7\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 52408 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-1632313479\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project7\bin org.testng.remote.RemoteTestNG -serport 52408 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-1632313479\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:21:07.775
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project7\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 52412 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-2087871501\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project7\bin org.testng.remote.RemoteTestNG -serport 52412 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-2087871501\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:24:05.811
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project7\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 52504 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\eclipse-workspace\Project7\testng.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project7\bin org.testng.remote.RemoteTestNG -serport 52504 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\eclipse-workspace\Project7\testng.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:33:16.134
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project7\bin
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 52742 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1975066494\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project7\bin org.testng.remote.RemoteTestNG -serport 52742 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project7\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1975066494\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:46:24.349
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project6\bin C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-examples-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-excelant-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-javadoc-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-full-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-lite-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-scratchpad-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\commons-compress-1.21.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\commons-logging-1.2.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\curvesapi-1.07.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\jakarta.activation-2.0.1.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\jakarta.xml.bind-api-3.0.1.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\slf4j-api-1.7.36.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\xmlbeans-5.1.1.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-codec-1.15.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-collections4-4.4.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-io-2.11.0.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-math3-3.6.1.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\log4j-api-2.18.0.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\SparseBitSet-1.2.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-anim-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-awt-util-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-bridge-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-codec-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-constants-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-css-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-dom-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-ext-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-gvt-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-i18n-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-parser-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-script-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-shared-resources-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svg-dom-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svggen-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svgrasterizer-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-transcoder-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-util-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-xml-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcpkix-jdk15on-1.70.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcprov-jdk15on-1.70.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcutil-jdk15on-1.70.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\fontbox-2.0.26.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\graphics2d-0.40.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\pdfbox-2.0.26.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xml-apis-1.4.01.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xml-apis-ext-1.3.04.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xmlgraphics-commons-2.6.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xmlsec-3.0.0.jar C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-4.0.0-alpha-2\selenium-server-4.0.0-alpha-2.jar C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-4.0.0-alpha-2\selenium-server-4.0.0-alpha-2-sources.jar C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-standalone-4.0.0-alpha-2.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 53194 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project6\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-517082948\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project6\bin:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-examples-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-excelant-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-javadoc-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-full-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-lite-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-scratchpad-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\commons-compress-1.21.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\commons-logging-1.2.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\curvesapi-1.07.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\jakarta.activation-2.0.1.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\jakarta.xml.bind-api-3.0.1.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\slf4j-api-1.7.36.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\xmlbeans-5.1.1.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-codec-1.15.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-collections4-4.4.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-io-2.11.0.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-math3-3.6.1.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\log4j-api-2.18.0.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\SparseBitSet-1.2.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-anim-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-awt-util-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-bridge-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-codec-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-constants-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-css-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-dom-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-ext-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-gvt-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-i18n-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-parser-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-script-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-shared-resources-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svg-dom-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svggen-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svgrasterizer-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-transcoder-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-util-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-xml-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcpkix-jdk15on-1.70.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcprov-jdk15on-1.70.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcutil-jdk15on-1.70.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\fontbox-2.0.26.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\graphics2d-0.40.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\pdfbox-2.0.26.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xml-apis-1.4.01.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xml-apis-ext-1.3.04.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xmlgraphics-commons-2.6.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xmlsec-3.0.0.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-4.0.0-alpha-2\selenium-server-4.0.0-alpha-2.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-4.0.0-alpha-2\selenium-server-4.0.0-alpha-2-sources.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-standalone-4.0.0-alpha-2.jar org.testng.remote.RemoteTestNG -serport 53194 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project6\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse-517082948\testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2025-07-30 16:47:14.906
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar C:\Users\ADMIN\eclipse-workspace\Project6\bin C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-examples-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-excelant-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-javadoc-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-full-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-lite-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-scratchpad-5.2.3.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\commons-compress-1.21.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\commons-logging-1.2.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\curvesapi-1.07.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\jakarta.activation-2.0.1.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\jakarta.xml.bind-api-3.0.1.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\slf4j-api-1.7.36.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\xmlbeans-5.1.1.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-codec-1.15.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-collections4-4.4.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-io-2.11.0.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-math3-3.6.1.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\log4j-api-2.18.0.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\SparseBitSet-1.2.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-anim-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-awt-util-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-bridge-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-codec-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-constants-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-css-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-dom-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-ext-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-gvt-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-i18n-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-parser-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-script-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-shared-resources-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svg-dom-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svggen-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svgrasterizer-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-transcoder-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-util-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-xml-1.14.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcpkix-jdk15on-1.70.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcprov-jdk15on-1.70.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcutil-jdk15on-1.70.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\fontbox-2.0.26.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\graphics2d-0.40.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\pdfbox-2.0.26.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xml-apis-1.4.01.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xml-apis-ext-1.3.04.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xmlgraphics-commons-2.6.jar C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xmlsec-3.0.0.jar C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-4.0.0-alpha-2\selenium-server-4.0.0-alpha-2.jar C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-4.0.0-alpha-2\selenium-server-4.0.0-alpha-2-sources.jar C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-standalone-4.0.0-alpha-2.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 53342 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project6\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1388316198\testng-customsuite.xml
+java -ea -classpath C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng-remote.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\testng.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\jcommander.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\bsh-2.0b4.jar:C:\Users\ADMIN\eclipse\java-2025-06\eclipse\configuration\org.eclipse.osgi\523\0\.cp\lib\snakeyaml.jar:C:\Users\ADMIN\eclipse-workspace\Project6\bin:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-examples-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-excelant-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-javadoc-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-full-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-ooxml-lite-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\poi-scratchpad-5.2.3.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\commons-compress-1.21.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\commons-logging-1.2.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\curvesapi-1.07.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\jakarta.activation-2.0.1.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\jakarta.xml.bind-api-3.0.1.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\slf4j-api-1.7.36.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\ooxml-lib\xmlbeans-5.1.1.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-codec-1.15.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-collections4-4.4.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-io-2.11.0.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\commons-math3-3.6.1.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\log4j-api-2.18.0.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\lib\SparseBitSet-1.2.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-anim-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-awt-util-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-bridge-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-codec-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-constants-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-css-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-dom-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-ext-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-gvt-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-i18n-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-parser-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-script-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-shared-resources-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svg-dom-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svggen-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-svgrasterizer-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-transcoder-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-util-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\batik-xml-1.14.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcpkix-jdk15on-1.70.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcprov-jdk15on-1.70.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\bcutil-jdk15on-1.70.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\fontbox-2.0.26.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\graphics2d-0.40.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\pdfbox-2.0.26.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xml-apis-1.4.01.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xml-apis-ext-1.3.04.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xmlgraphics-commons-2.6.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\poi-bin-5.2.3-20220909\poi-bin-5.2.3\auxiliary\xmlsec-3.0.0.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-4.0.0-alpha-2\selenium-server-4.0.0-alpha-2.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-4.0.0-alpha-2\selenium-server-4.0.0-alpha-2-sources.jar:C:\My_Data\Daihoc\Kiem-thu\pracs\selenium-server-standalone-4.0.0-alpha-2.jar org.testng.remote.RemoteTestNG -serport 53342 -protocol json -d C:\Users\ADMIN\eclipse-workspace\Project6\test-output C:\Users\ADMIN\AppData\Local\Temp\testng-eclipse--1388316198\testng-customsuite.xml
+
+!ENTRY org.eclipse.ui.ide 4 4 2025-07-30 16:50:20.620
+!MESSAGE Not properly disposed SWT resource
+!STACK 0
+java.lang.Error: SWT Resource was not properly disposed
+	at org.eclipse.swt.graphics.Resource.initNonDisposeTracking(Resource.java:191)
+	at org.eclipse.swt.graphics.Resource.<init>(Resource.java:124)
+	at org.eclipse.swt.graphics.Image.<init>(Image.java:567)
+	at org.eclipse.jface.resource.URLImageDescriptor.createImage(URLImageDescriptor.java:299)
+	at org.eclipse.jface.resource.ImageDescriptor.createImage(ImageDescriptor.java:331)
+	at org.eclipse.jface.resource.ImageDescriptor.createImage(ImageDescriptor.java:309)
+	at org.testng.eclipse.ui.AbstractTab.initImages(AbstractTab.java:499)
+	at org.testng.eclipse.ui.AbstractTab.createTabControl(AbstractTab.java:166)
+	at org.testng.eclipse.ui.TestRunnerViewPart.createTabControl(TestRunnerViewPart.java:722)
+	at org.testng.eclipse.ui.TestRunnerViewPart.loadTestRunTabs(TestRunnerViewPart.java:713)
+	at org.testng.eclipse.ui.TestRunnerViewPart.createTestRunTabs(TestRunnerViewPart.java:673)
+	at org.testng.eclipse.ui.TestRunnerViewPart.createPartControl(TestRunnerViewPart.java:799)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.createPartControl(CompatibilityPart.java:160)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityView.createPartControl(CompatibilityView.java:155)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.create(CompatibilityPart.java:367)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:56)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:977)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:939)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalInject(InjectorImpl.java:139)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalMake(InjectorImpl.java:386)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.make(InjectorImpl.java:312)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.make(ContextInjectionFactory.java:203)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.createFromBundle(ReflectionContributionFactory.java:90)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.doCreate(ReflectionContributionFactory.java:59)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.create(ReflectionContributionFactory.java:42)
+	at org.eclipse.ui.internal.WorkbenchContributionFactory.create(WorkbenchContributionFactory.java:46)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributedPartRenderer.createWidget(ContributedPartRenderer.java:134)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:991)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$1.run(PartRenderingEngine.java:543)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:527)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ElementReferenceRenderer.createWidget(ElementReferenceRenderer.java:73)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:991)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:762)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$2.run(PartRenderingEngine.java:727)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:711)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.lambda$0(PartServiceImpl.java:110)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.lambda$0(UIEventHandler.java:38)
+	at org.eclipse.swt.widgets.Synchronizer.syncExec(Synchronizer.java:183)
+	at org.eclipse.ui.internal.UISynchronizer.syncExec(UISynchronizer.java:133)
+	at org.eclipse.swt.widgets.Display.syncExec(Display.java:4870)
+	at org.eclipse.e4.ui.workbench.swt.DisplayUISynchronize.syncExec(DisplayUISynchronize.java:34)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.handleEvent(UIEventHandler.java:38)
+	at org.eclipse.equinox.internal.event.EventHandlerWrapper.handleEvent(EventHandlerWrapper.java:206)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:201)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.ListenerQueue.dispatchEventSynchronous(ListenerQueue.java:151)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.dispatchEvent(EventAdminImpl.java:132)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.sendEvent(EventAdminImpl.java:73)
+	at org.eclipse.equinox.internal.event.EventComponent.sendEvent(EventComponent.java:48)
+	at org.eclipse.e4.ui.services.internal.events.EventBroker.send(EventBroker.java:55)
+	at org.eclipse.e4.ui.internal.workbench.UIEventPublisher.notifyChanged(UIEventPublisher.java:60)
+	at org.eclipse.emf.common.notify.impl.BasicNotifierImpl.eNotify(BasicNotifierImpl.java:424)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElementGen(ElementContainerImpl.java:168)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElement(ElementContainerImpl.java:187)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.showElementInWindow(ModelServiceImpl.java:661)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.bringToTop(ModelServiceImpl.java:625)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.delegateBringToTop(PartServiceImpl.java:796)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.activate(PartServiceImpl.java:764)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.activate(PartServiceImpl.java:686)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.activate(PartServiceImpl.java:681)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.showPart(PartServiceImpl.java:1262)
+	at org.eclipse.ui.internal.WorkbenchPage.showPart(WorkbenchPage.java:1245)
+	at org.eclipse.ui.internal.WorkbenchPage.busyShowView(WorkbenchPage.java:1233)
+	at org.eclipse.ui.internal.WorkbenchPage.lambda$13(WorkbenchPage.java:4243)
+	at org.eclipse.swt.custom.BusyIndicator.showWhile(BusyIndicator.java:67)
+	at org.eclipse.ui.internal.WorkbenchPage.showView(WorkbenchPage.java:4241)
+	at org.eclipse.ui.internal.WorkbenchPage.showView(WorkbenchPage.java:4225)
+	at org.testng.eclipse.TestNGPlugin.showTestRunnerViewPartInActivePage(TestNGPlugin.java:243)
+	at org.testng.eclipse.TestNGPlugin.connectTestRunner(TestNGPlugin.java:216)
+	at org.testng.eclipse.TestNGPlugin$2.run(TestNGPlugin.java:207)
+	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
+	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
+	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4111)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3727)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:678)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:583)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:185)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:219)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:627)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:575)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1431)
+
+!ENTRY org.eclipse.ui.ide 4 4 2025-07-30 16:50:20.622
+!MESSAGE Not properly disposed SWT resource
+!STACK 0
+java.lang.Error: SWT Resource was not properly disposed
+	at org.eclipse.swt.graphics.Resource.initNonDisposeTracking(Resource.java:191)
+	at org.eclipse.swt.graphics.Resource.<init>(Resource.java:124)
+	at org.eclipse.swt.graphics.Image.<init>(Image.java:567)
+	at org.eclipse.jface.resource.URLImageDescriptor.createImage(URLImageDescriptor.java:299)
+	at org.eclipse.jface.resource.ImageDescriptor.createImage(ImageDescriptor.java:331)
+	at org.eclipse.jface.resource.ImageDescriptor.createImage(ImageDescriptor.java:309)
+	at org.testng.eclipse.ui.AbstractTab.initImages(AbstractTab.java:499)
+	at org.testng.eclipse.ui.AbstractTab.createTabControl(AbstractTab.java:166)
+	at org.testng.eclipse.ui.TestRunnerViewPart.createTabControl(TestRunnerViewPart.java:722)
+	at org.testng.eclipse.ui.TestRunnerViewPart.loadTestRunTabs(TestRunnerViewPart.java:713)
+	at org.testng.eclipse.ui.TestRunnerViewPart.createTestRunTabs(TestRunnerViewPart.java:673)
+	at org.testng.eclipse.ui.TestRunnerViewPart.createPartControl(TestRunnerViewPart.java:799)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.createPartControl(CompatibilityPart.java:160)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityView.createPartControl(CompatibilityView.java:155)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.create(CompatibilityPart.java:367)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:56)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:977)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:939)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalInject(InjectorImpl.java:139)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalMake(InjectorImpl.java:386)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.make(InjectorImpl.java:312)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.make(ContextInjectionFactory.java:203)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.createFromBundle(ReflectionContributionFactory.java:90)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.doCreate(ReflectionContributionFactory.java:59)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.create(ReflectionContributionFactory.java:42)
+	at org.eclipse.ui.internal.WorkbenchContributionFactory.create(WorkbenchContributionFactory.java:46)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributedPartRenderer.createWidget(ContributedPartRenderer.java:134)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:991)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$1.run(PartRenderingEngine.java:543)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:527)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ElementReferenceRenderer.createWidget(ElementReferenceRenderer.java:73)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:991)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:762)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$2.run(PartRenderingEngine.java:727)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:711)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.lambda$0(PartServiceImpl.java:110)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.lambda$0(UIEventHandler.java:38)
+	at org.eclipse.swt.widgets.Synchronizer.syncExec(Synchronizer.java:183)
+	at org.eclipse.ui.internal.UISynchronizer.syncExec(UISynchronizer.java:133)
+	at org.eclipse.swt.widgets.Display.syncExec(Display.java:4870)
+	at org.eclipse.e4.ui.workbench.swt.DisplayUISynchronize.syncExec(DisplayUISynchronize.java:34)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.handleEvent(UIEventHandler.java:38)
+	at org.eclipse.equinox.internal.event.EventHandlerWrapper.handleEvent(EventHandlerWrapper.java:206)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:201)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.ListenerQueue.dispatchEventSynchronous(ListenerQueue.java:151)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.dispatchEvent(EventAdminImpl.java:132)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.sendEvent(EventAdminImpl.java:73)
+	at org.eclipse.equinox.internal.event.EventComponent.sendEvent(EventComponent.java:48)
+	at org.eclipse.e4.ui.services.internal.events.EventBroker.send(EventBroker.java:55)
+	at org.eclipse.e4.ui.internal.workbench.UIEventPublisher.notifyChanged(UIEventPublisher.java:60)
+	at org.eclipse.emf.common.notify.impl.BasicNotifierImpl.eNotify(BasicNotifierImpl.java:424)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElementGen(ElementContainerImpl.java:168)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElement(ElementContainerImpl.java:187)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.showElementInWindow(ModelServiceImpl.java:661)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.bringToTop(ModelServiceImpl.java:625)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.delegateBringToTop(PartServiceImpl.java:796)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.activate(PartServiceImpl.java:764)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.activate(PartServiceImpl.java:686)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.activate(PartServiceImpl.java:681)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.showPart(PartServiceImpl.java:1262)
+	at org.eclipse.ui.internal.WorkbenchPage.showPart(WorkbenchPage.java:1245)
+	at org.eclipse.ui.internal.WorkbenchPage.busyShowView(WorkbenchPage.java:1233)
+	at org.eclipse.ui.internal.WorkbenchPage.lambda$13(WorkbenchPage.java:4243)
+	at org.eclipse.swt.custom.BusyIndicator.showWhile(BusyIndicator.java:67)
+	at org.eclipse.ui.internal.WorkbenchPage.showView(WorkbenchPage.java:4241)
+	at org.eclipse.ui.internal.WorkbenchPage.showView(WorkbenchPage.java:4225)
+	at org.testng.eclipse.TestNGPlugin.showTestRunnerViewPartInActivePage(TestNGPlugin.java:243)
+	at org.testng.eclipse.TestNGPlugin.connectTestRunner(TestNGPlugin.java:216)
+	at org.testng.eclipse.TestNGPlugin$2.run(TestNGPlugin.java:207)
+	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
+	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
+	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4111)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3727)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:678)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:583)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:185)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:219)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:627)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:575)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1431)
+
+!ENTRY org.eclipse.ui.ide 4 4 2025-07-30 16:50:20.623
+!MESSAGE Not properly disposed SWT resource
+!STACK 0
+java.lang.Error: SWT Resource was not properly disposed
+	at org.eclipse.swt.graphics.Resource.initNonDisposeTracking(Resource.java:191)
+	at org.eclipse.swt.graphics.Resource.<init>(Resource.java:124)
+	at org.eclipse.swt.graphics.Image.<init>(Image.java:567)
+	at org.eclipse.jface.resource.URLImageDescriptor.createImage(URLImageDescriptor.java:299)
+	at org.eclipse.jface.resource.ImageDescriptor.createImage(ImageDescriptor.java:331)
+	at org.eclipse.jface.resource.ImageDescriptor.createImage(ImageDescriptor.java:309)
+	at org.testng.eclipse.ui.AbstractTab.initImages(AbstractTab.java:499)
+	at org.testng.eclipse.ui.AbstractTab.createTabControl(AbstractTab.java:166)
+	at org.testng.eclipse.ui.TestRunnerViewPart.createTabControl(TestRunnerViewPart.java:722)
+	at org.testng.eclipse.ui.TestRunnerViewPart.loadTestRunTabs(TestRunnerViewPart.java:713)
+	at org.testng.eclipse.ui.TestRunnerViewPart.createTestRunTabs(TestRunnerViewPart.java:673)
+	at org.testng.eclipse.ui.TestRunnerViewPart.createPartControl(TestRunnerViewPart.java:799)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.createPartControl(CompatibilityPart.java:160)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityView.createPartControl(CompatibilityView.java:155)
+	at org.eclipse.ui.internal.e4.compatibility.CompatibilityPart.create(CompatibilityPart.java:367)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:56)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:977)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.processAnnotated(InjectorImpl.java:939)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalInject(InjectorImpl.java:139)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.internalMake(InjectorImpl.java:386)
+	at org.eclipse.e4.core.internal.di.InjectorImpl.make(InjectorImpl.java:312)
+	at org.eclipse.e4.core.contexts.ContextInjectionFactory.make(ContextInjectionFactory.java:203)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.createFromBundle(ReflectionContributionFactory.java:90)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.doCreate(ReflectionContributionFactory.java:59)
+	at org.eclipse.e4.ui.internal.workbench.ReflectionContributionFactory.create(ReflectionContributionFactory.java:42)
+	at org.eclipse.ui.internal.WorkbenchContributionFactory.create(WorkbenchContributionFactory.java:46)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ContributedPartRenderer.createWidget(ContributedPartRenderer.java:134)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:991)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$1.run(PartRenderingEngine.java:543)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:527)
+	at org.eclipse.e4.ui.workbench.renderers.swt.ElementReferenceRenderer.createWidget(ElementReferenceRenderer.java:73)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createWidget(PartRenderingEngine.java:991)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:658)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.safeCreateGui(PartRenderingEngine.java:762)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$2.run(PartRenderingEngine.java:727)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.createGui(PartRenderingEngine.java:711)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.lambda$0(PartServiceImpl.java:110)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.lambda$0(UIEventHandler.java:38)
+	at org.eclipse.swt.widgets.Synchronizer.syncExec(Synchronizer.java:183)
+	at org.eclipse.ui.internal.UISynchronizer.syncExec(UISynchronizer.java:133)
+	at org.eclipse.swt.widgets.Display.syncExec(Display.java:4870)
+	at org.eclipse.e4.ui.workbench.swt.DisplayUISynchronize.syncExec(DisplayUISynchronize.java:34)
+	at org.eclipse.e4.ui.services.internal.events.UIEventHandler.handleEvent(UIEventHandler.java:38)
+	at org.eclipse.equinox.internal.event.EventHandlerWrapper.handleEvent(EventHandlerWrapper.java:206)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:201)
+	at org.eclipse.equinox.internal.event.EventHandlerTracker.dispatchEvent(EventHandlerTracker.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.ListenerQueue.dispatchEventSynchronous(ListenerQueue.java:151)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.dispatchEvent(EventAdminImpl.java:132)
+	at org.eclipse.equinox.internal.event.EventAdminImpl.sendEvent(EventAdminImpl.java:73)
+	at org.eclipse.equinox.internal.event.EventComponent.sendEvent(EventComponent.java:48)
+	at org.eclipse.e4.ui.services.internal.events.EventBroker.send(EventBroker.java:55)
+	at org.eclipse.e4.ui.internal.workbench.UIEventPublisher.notifyChanged(UIEventPublisher.java:60)
+	at org.eclipse.emf.common.notify.impl.BasicNotifierImpl.eNotify(BasicNotifierImpl.java:424)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElementGen(ElementContainerImpl.java:168)
+	at org.eclipse.e4.ui.model.application.ui.impl.ElementContainerImpl.setSelectedElement(ElementContainerImpl.java:187)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.showElementInWindow(ModelServiceImpl.java:661)
+	at org.eclipse.e4.ui.internal.workbench.ModelServiceImpl.bringToTop(ModelServiceImpl.java:625)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.delegateBringToTop(PartServiceImpl.java:796)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.activate(PartServiceImpl.java:764)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.activate(PartServiceImpl.java:686)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.activate(PartServiceImpl.java:681)
+	at org.eclipse.e4.ui.internal.workbench.PartServiceImpl.showPart(PartServiceImpl.java:1262)
+	at org.eclipse.ui.internal.WorkbenchPage.showPart(WorkbenchPage.java:1245)
+	at org.eclipse.ui.internal.WorkbenchPage.busyShowView(WorkbenchPage.java:1233)
+	at org.eclipse.ui.internal.WorkbenchPage.lambda$13(WorkbenchPage.java:4243)
+	at org.eclipse.swt.custom.BusyIndicator.showWhile(BusyIndicator.java:67)
+	at org.eclipse.ui.internal.WorkbenchPage.showView(WorkbenchPage.java:4241)
+	at org.eclipse.ui.internal.WorkbenchPage.showView(WorkbenchPage.java:4225)
+	at org.testng.eclipse.TestNGPlugin.showTestRunnerViewPartInActivePage(TestNGPlugin.java:243)
+	at org.testng.eclipse.TestNGPlugin.connectTestRunner(TestNGPlugin.java:216)
+	at org.testng.eclipse.TestNGPlugin$2.run(TestNGPlugin.java:207)
+	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
+	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
+	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4111)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:3727)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1151)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:678)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:583)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:185)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:219)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:627)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:575)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1431)
+!SESSION 2025-08-01 12:19:22.951 -----------------------------------------------
+eclipse.buildId=4.36.0.20250605-1300
+java.version=21.0.8
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.java.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.java.product
+
+!ENTRY ch.qos.logback.classic 1 0 2025-08-01 12:19:57.185
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2025-08-01 12:20:05.670
+!MESSAGE Logback config file: C:\Users\ADMIN\eclipse-workspace\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.100.20250418-1315.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-08-01 12:20:19.688
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\ADMIN'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.

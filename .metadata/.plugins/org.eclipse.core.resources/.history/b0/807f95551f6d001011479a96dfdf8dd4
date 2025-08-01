@@ -1,0 +1,32 @@
+package Demo;
+
+import java.util.concurrent.TimeUnit;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+public class TestFacebookRegistration {
+
+	public static void main(String[] args) {
+		
+		System.setProperty("webdriver.gecko.driver", "C:\\My_Data\\Daihoc\\Kiem-thu\\pracs\\geckodriver-v0.36.0-win64\\geckodriver.exe");
+		WebDriver driver = new FirefoxDriver();
+
+		driver.get("https://vi-vn.facebook.com/");
+		
+		driver.manage().timeouts().implicitlyWait(30, TimeUnit.SECONDS);
+		driver.manage().timeouts().pageLoadTimeout(30, TimeUnit.SECONDS);
+		
+		//		
+		
+		driver.findElement(By.linkText("Tạo tài khoản mới")).click();
+		
+		
+		
+		
+	}
+	
+	
+	
+}
